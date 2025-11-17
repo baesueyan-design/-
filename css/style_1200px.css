@@ -1,0 +1,304 @@
+/* 1200px : 태블릿 레이아웃 */
+@media (max-width: 1200px) {
+
+  /* 전역/컨테이너 */
+  body {
+    min-width: 0;
+  }
+
+  .container,
+  .header-row {
+    max-width: 1080px;
+    padding: 0 20px;
+  }
+
+  .header-row {
+    height: 80px;
+    gap: 16px;
+  }
+
+  .hero {
+    height: 560px;
+    background-image: url("../image/메인페이지_태블릿.png");
+    background-size: cover;
+    background-position: center top;
+  }
+
+  .hero__left {
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+
+  .hero__left .eyebrow {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+
+  .hero__left h1 {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  .hero__cta {
+    gap: 20px;
+  }
+
+  /* 메뉴 숨기고 아이콘 + 햄버거 */
+  .header-row nav>ul {
+    display: none;
+  }
+
+  .header-row nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .icons {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-left: auto;
+    /* 오른쪽 정렬 */
+  }
+
+  .icons figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .icons img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+  }
+
+  .icons03 img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .icons02 img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+  }
+
+  .hamburger {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    margin-left: 6px;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: #111;
+    border-radius: 1px;
+  }
+
+  .auth-actions {
+    display: none;
+  }
+
+  /* 텍스트 버튼은 숨김(이미지 아이콘 사용) */
+
+  /* 3) 퀵메뉴: 태블릿에서 표시/우측 고정 */
+  .quickmenu {
+    display: flex;
+    position: fixed;
+    top: 240px;
+    right: 12px;
+    left: auto;
+    margin-left: 0;
+    transform: none;
+    gap: 14px;
+    z-index: 50;
+  }
+
+  .quickmenu .circle {
+    width: 72px;
+    height: 72px;
+  }
+
+  .quickmenu .circle img {
+    width: 44px;
+    height: 50px;
+  }
+
+  .quickmenu .quick_btn {
+    width: 100px;
+    height: 80px;
+    font-size: 16px;
+  }
+
+  .quickmenu li a {
+    font-size: 12px;
+  }
+
+  /* --- 섹션01 : 4카드 → 2열 --- */
+  .section01 {
+    padding: 48px 20px;
+  }
+
+  .section01 .items {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .section01 .item .text {
+    margin-top: 24px;
+  }
+
+  .section01 .item .text h2 {
+    margin-bottom: 16px;
+  }
+
+  /* --- 섹션02 : 좌 배너 / 우 영상 --- */
+  .s02 {
+    padding: 60px 0;
+  }
+
+  .s02__container {
+    padding: 0 20px;
+  }
+
+  .s02__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: start;
+  }
+
+  .s02__btn {
+    margin-bottom: 8px;
+  }
+
+  .s02__tv {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+  }
+
+  .s02__banner:hover img,
+  .s02__tv:hover,
+  .s02__tv:hover img {
+    transform: none;
+  }
+
+  /* --- 섹션03 : 2열 + 포스터 전체폭 --- */
+  .section03 {
+    padding: 70px 0;
+  }
+
+  .section03 .sec-title {
+    margin: 0 auto 16px;
+    font-size: 24px;
+  }
+
+  .section03 .s3-grid {
+    max-width: 1080px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "c1 c2"
+      "c3 c4"
+      "poster poster";
+    gap: 24px;
+  }
+
+  .section03 .s3-invite {
+    margin-left: 0;
+  }
+
+  .section03 .s3-invite .inv {
+    width: 100%;
+  }
+
+  .section03 .s3-block__body img {
+    max-height: 240px;
+  }
+
+  /* --- 섹션04 : 몰 --- */
+  .section04 {
+    min-width: 0;
+    height: auto;
+    padding: 70px 0;
+  }
+
+  .section04>.container {
+    max-width: 1080px;
+    padding-left: 20px;
+  }
+
+  .shop__grid {
+    height: auto;
+    flex-wrap: wrap;
+  }
+
+  .promo-card {
+    width: 280px;
+  }
+
+  .products {
+    flex: 1 1 0;
+  }
+
+  .products__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .product-card:nth-child(n+5) {
+    display: none;
+  }
+
+  /* 2×2만 노출 */
+
+  /* --- 섹션05 --- */
+  .section05 {
+    padding: 100px 0;
+  }
+
+  .service-card {
+    flex: 0 0 260px;
+  }
+
+  /* --- 푸터 --- */
+  .footer-body {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .footer-col--left,
+  .footer-col--center {
+    padding: 60px 0;
+  }
+
+  .footer-col--right .contact-group {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 14px;
+    padding: 40px 0;
+  }
+
+  .footer-col--right .contact-group {
+    margin-left: 50px;
+  }
+
+  /* 팝업 패널 폭 */
+  .popup__panel {
+    width: min(100%, 520px);
+  }
+}
