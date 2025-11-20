@@ -2,327 +2,309 @@
 <html lang="ko">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>꼬망세 리뉴얼 – 모던 스타일</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <title>설빙 공식 홈페이지</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" media="screen and (max-width:1024px)" href="./css/style(1024px).css">
+    <link rel="stylesheet" media="screen and (max-width:726px)" href="./css/style(726px).css">
+
+    <!-- 시각적으로 숨기기 (접근성용) -->
+    <style>
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
 </head>
+
 
 <body>
 
-  <!-- ============================================
-       상단 배너
-  ============================================ -->
-  <header>
-    <div class="bn">
-      <h4>
-        <span>10월 신규 업데이트</span> : AI비서와 교사 커뮤니티가 새로워졌어요!
-      </h4>
-      <a href="#" class="btn">바로가기</a>
-    </div>
+    <!-- 🟦 Skip Navigation -->
+    <a href="#main" class="sr-only">본문으로 바로가기</a>
 
-    <div class="header-row">
-      <div class="logo">
-        <img src="https://picsum.photos/seed/logo/140/40" alt="꼬망세 로고" />
-      </div>
 
-      <nav>
-        <ul>
-          <li><a href="#">자료실</a></li>
-          <li><a href="#">AI비서</a></li>
-          <li><a href="#">원운영도우미</a></li>
-          <li><a href="#">커뮤니티</a></li>
-          <li><a href="#">꼬망세몰</a></li>
-        </ul>
 
-        <div class="search-bar">
-          <input type="text" placeholder="자료, 콘텐츠를 검색하세요" />
-          <button>🔍</button>
-        </div>
+    <!-- ===========================================================
+   🟫 HEADER
+=========================================================== -->
+    <header class="top-header">
+        <div class="header-inner">
 
-        <div class="icons">
-          <figure><img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="마이페이지" /></figure>
-          <figure><img src="https://cdn-icons-png.flaticon.com/512/1170/1170627.png" alt="장바구니" /></figure>
-        </div>
-      </nav>
-    </div>
-  </header>
+            <!-- 로고 -->
+            <h1 class="logo">
+                <a href="index.html">
+                    <img src="./image/logo.png" alt="설빙 홈">
+                </a>
+            </h1>
 
-  <!-- ============================================
-       히어로 섹션
-  ============================================ -->
-  <section class="hero">
-    <div class="container">
-      <div class="hero__left">
-        <div class="eyebrow">유아교육 콘텐츠 플랫폼</div>
-        <h1>함께 배우고 나누는,<br />선생님을 위한 꼬망세</h1>
-        <div class="hero__cta">
-          <a href="#" class="btn">자료 보러가기</a>
-          <a href="#" class="btn outline">AI비서 만나보기</a>
-        </div>
-      </div>
-    </div>
-  </section>
+            <!-- 데스크탑 GNB -->
+            <nav class="gnb" id="gnb" aria-label="주 메뉴">
+                <ul>
+                    <li><a href="https://sulbing.com/brand/story.php">BRAND</a></li>
+                    <li><a href="https://sulbing.com/menu/">MENU</a></li>
+                    <li><a href="https://sulbing.com/news/">NEWS</a></li>
+                    <li><a href="https://sulbing.com/store/">STORE</a></li>
+                    <li><a href="https://sulbing.com/startup/global/">Global Sulbing</a></li>
+                </ul>
+            </nav>
 
-  <!-- ============================================
-       섹션 01 - 선생님 도와드릴게요
-  ============================================ -->
-  <section class="section01">
-    <div class="s_text">
-      <h2>선생님, 도와드릴게요 👩‍🏫</h2>
-      <h3>수업 준비부터 원 운영까지, 꼬망세가 함께합니다</h3>
-    </div>
-
-    <div class="items">
-      <div class="item">
-        <figure><img src="https://picsum.photos/400/400?random=11" alt="수업자료실" /></figure>
-        <div class="text">
-          <span>수업자료</span>
-          <h2>연령별 활동자료</h2>
-          <p>월간 주제에 맞춘 활동지, 부모 안내문, 교육계획안까지!</p>
-          <div class="go-link"><a href="#">바로가기 →</a></div>
-        </div>
-      </div>
-
-      <div class="item">
-        <figure><img src="https://picsum.photos/400/400?random=12" alt="AI비서" /></figure>
-        <div class="text">
-          <span>AI비서</span>
-          <h2>문서 자동작성 도우미</h2>
-          <p>관찰일지, 가정통신문, 공문까지 클릭 한 번으로 완성!</p>
-          <div class="go-link"><a href="#">AI로 바로가기 →</a></div>
-        </div>
-      </div>
-
-      <div class="item">
-        <figure><img src="https://picsum.photos/400/400?random=13" alt="원운영도우미" /></figure>
-        <div class="text">
-          <span>운영지원</span>
-          <h2>출결·공지·가정통신문 관리</h2>
-          <p>원 운영에 필요한 모든 기능을 한곳에서 관리하세요.</p>
-          <div class="go-link"><a href="#">관리하러가기 →</a></div>
-        </div>
-      </div>
-
-      <div class="item">
-        <figure><img src="https://picsum.photos/400/400?random=14" alt="커뮤니티" /></figure>
-        <div class="text">
-          <span>교사 커뮤니티</span>
-          <h2>소통과 나눔 공간</h2>
-          <p>전국 유치원 교사들과 함께 자료를 공유하고 이야기해요.</p>
-          <div class="go-link"><a href="#">커뮤니티 바로가기 →</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================
-       섹션 02 - 이런 자료 + 꼬망TV
-  ============================================ -->
-  <section class="s02">
-    <div class="s02__container">
-      <div class="s02__row">
-        <div class="s02__col">
-          <div class="s02__text">
-            <div class="s02__title">이런 자료 찾고 계신가요?</div>
-            <div class="s02__desc">매달 업데이트되는 교육 콘텐츠로 수업 준비를 간편하게!</div>
-          </div>
-
-          <div class="slide-container">
-            <div class="slide-wrapper">
-              <div class="s02__banner"><img src="https://picsum.photos/900/500?random=21" alt="가을놀이 자료" /></div>
-              <div class="s02__banner"><img src="https://picsum.photos/900/500?random=22" alt="크리스마스 활동지" /></div>
-              <div class="s02__banner"><img src="https://picsum.photos/900/500?random=23" alt="봄꽃 꾸미기" /></div>
+            <!-- 헤더 버튼 -->
+            <div class="header-actions">
+                <a href="https://brand.naver.com/sulbing" aria-label="설빙몰 바로가기">
+                    <img src="./image/btn_sulbingmall(tab).png" alt="">
+                </a>
+                <a href="https://sulbing.com/startup/index.php" aria-label="창업 안내 바로가기">
+                    <img src="./image/btn_open_info(tab).png" alt="">
+                </a>
             </div>
-          </div>
-          <div class="slide-indicators">
-            <div class="indicator active"></div>
-            <div class="indicator"></div>
-            <div class="indicator"></div>
-          </div>
 
-          <a href="#" class="s02__btn">자료 더보기 →</a>
+            <!-- 모바일 햄버거 -->
+            <button class="hamburger-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"
+                aria-label="모바일 메뉴 열기">
+                <img src="./image/btn_gnb_ham_menu.png" alt="">
+            </button>
+
         </div>
 
-        <div class="s02__col">
-          <div class="s02__text">
-            <div class="s02__title">꼬망TV 🎥</div>
-            <div class="s02__desc">아이와 함께 보는 즐거운 영상 콘텐츠</div>
-          </div>
-          <a href="#" class="s02__tv">
-            <img src="https://picsum.photos/900/500?random=24" alt="꼬망TV 영상 썸네일" />
-            <div class="s02__play">▶</div>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+        <!-- 모바일 메뉴 -->
+        <nav class="mobile-menu" id="mobile-menu" aria-label="모바일 주 메뉴">
+            <ul>
+                <li><a href="https://sulbing.com/brand/story.php">BRAND</a></li>
+                <li><a href="https://sulbing.com/menu/">MENU</a></li>
+                <li><a href="https://sulbing.com/news/">NEWS</a></li>
+                <li><a href="https://sulbing.com/store/">STORE</a></li>
+                <li><a href="https://sulbing.com/startup/global/">Global Sulbing</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- ============================================
-       섹션 03 - 슬기로운 교사 생활서
-  ============================================ -->
-  <section class="section03">
-    <h2 class="sec-title">슬기로운 교사 생활서 📚</h2>
 
-    <div class="s3-grid">
-      <div class="s3-block">
-        <div class="s3-block__head">
-          <h3>교사 꿀팁</h3>
-          <p>유용한 수업 아이디어와 꿀정보 모음</p>
-          <a href="#" class="btn-link">자세히 보기 →</a>
-        </div>
-        <div class="s3-block__body">
-          <img src="https://picsum.photos/400/250?random=31" alt="교사 팁 이미지" />
-        </div>
-      </div>
 
-      <div class="s3-block">
-        <div class="s3-block__head">
-          <h3>행사 아이디어</h3>
-          <p>특별한 날을 위한 행사 구성</p>
-          <a href="#" class="btn-link">자세히 보기 →</a>
-        </div>
-        <div class="s3-block__body">
-          <img src="https://picsum.photos/400/250?random=32" alt="행사 아이디어" />
-        </div>
-      </div>
 
-      <div class="s3-block">
-        <div class="s3-block__head">
-          <h3>학부모 소통</h3>
-          <p>가정과 함께하는 교육자료</p>
-          <a href="#" class="btn-link">자세히 보기 →</a>
-        </div>
-        <div class="s3-block__body">
-          <img src="https://picsum.photos/400/250?random=33" alt="소통 자료" />
-        </div>
-      </div>
 
-      <div class="s3-invite">
-        <div class="inv">
-          <div class="inv__track">
-            <div class="inv__slide"><img src="https://picsum.photos/800/300?random=34" alt="초대1" /></div>
-            <div class="inv__slide"><img src="https://picsum.photos/800/300?random=35" alt="초대2" /></div>
-          </div>
-          <button class="inv__nav inv__prev">‹</button>
-          <button class="inv__nav inv__next">›</button>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- ===========================================================
+   🟣 HERO (메인 배너)
+=========================================================== -->
+    <main id="main">
+        <section class="hero" aria-label="메인 프로모션 배너">
+            <div class="hero-slider">
 
-  <!-- ============================================
-       섹션 04 + 푸터
-  ============================================ -->
-  <section class="section04" id="shop">
-    <div class="shop__head">
-      <div class="shop__title">
-        <h2>꼬망세몰 🛒</h2>
-      </div>
-      <p class="shop__subtitle">교실에서 바로 쓰는 교구와 교재를 한 곳에서</p>
-    </div>
+                <!-- 1 -->
+                <article aria-label="흑절미 설빙 프로모션">
+                    <figure>
+                        <img src="./image/main_banner_흑절미.jpg" class="pcOnly" aria-hidden="true" alt="">
+                        <img src="./image/main_banner_흑절미(tab).png" class="mobileOnly" alt="흑절미 설빙 프로모션 이미지">
+                    </figure>
+                </article>
 
-    <div class="shop__grid">
-      <aside class="promo-card"><img src="https://picsum.photos/600/700?random=41" alt="프로모 배너" /></aside>
-      <section class="products">
-        <div class="shop__row">
-          <div class="shop__section-label">이 달의 추천</div>
-          <a href="#" class="shop__more">더보기 →</a>
-        </div>
+                <!-- 2 -->
+                <article aria-label="돼지바 설빙 프로모션">
+                    <figure>
+                        <img src="./image/main_banner_돼지바.jpg" class="pcOnly" aria-hidden="true" alt="">
+                        <img src="./image/main_banner_돼지바(tab).png" class="mobileOnly" alt="돼지바 설빙 프로모션 이미지">
+                    </figure>
+                </article>
 
-        <div class="products__viewport" id="productsViewport">
-          <ul class="products__list" id="productsList">
-            <li class="product-card">
-              <div class="product-card__media"><img src="https://picsum.photos/300/300?random=42" alt="상품1" /></div>
-              <div class="product-card__body">
-                <div class="product-card__title">교실 벽면 포스터 세트</div>
-                <div class="product-card__price price">
-                  <span class="price-badge">NEW</span>
-                  <strong>12,000</strong><span class="won">원</span>
+                <!-- 3 -->
+                <article aria-label="구슬 설빙 프로모션">
+                    <figure>
+                        <img src="./image/main_banner_구슬.jpg" class="pcOnly" aria-hidden="true" alt="">
+                        <img src="./image/main_banner_구슬(tab).png" class="mobileOnly" alt="구슬 설빙 프로모션 이미지">
+                    </figure>
+                </article>
+
+            </div>
+
+            <!-- 슬라이드 버튼 및 점 -->
+            <div class="hero-controls">
+                <button class="prev" aria-label="이전 슬라이드">
+                    <img src="./image/back.png" alt="">
+                </button>
+                <button class="next" aria-label="다음 슬라이드">
+                    <img src="./image/next.png" alt="">
+                </button>
+
+                <div class="pager" role="tablist">
+                    <span role="tab" aria-label="1번 슬라이드"></span>
+                    <span role="tab" aria-label="2번 슬라이드"></span>
+                    <span role="tab" aria-label="3번 슬라이드"></span>
                 </div>
-              </div>
-            </li>
-            <li class="product-card">
-              <div class="product-card__media"><img src="https://picsum.photos/300/300?random=43" alt="상품2" /></div>
-              <div class="product-card__body">
-                <div class="product-card__title">자석 교구 세트</div>
-                <div class="product-card__price price">
-                  <strong>24,900</strong><span class="won">원</span>
+            </div>
+        </section>
+
+
+
+
+        <!-- ===========================================================
+   🟡 MENU LIST
+=========================================================== -->
+        <section class="sulbing-menu" aria-labelledby="menu-title">
+            <div class="menuList">
+                <div class="inner">
+
+                    <!-- 이미지 대체 제목 -->
+                    <h2 id="menu-title" class="sr-only">설빙 메뉴</h2>
+
+                    <div class="titleArea">
+                        <div class="title">
+                            <img src="./image/main_title_01.png" alt="설빙 메뉴">
+                        </div>
+
+                        <div class="btnArea">
+                            <a href="https://sulbing.com/menu/?type=%EC%82%AC%EC%9D%B4%EB%93%9C" aria-label="사이드 메뉴 보기">
+                                <img src="./image/btn_side(tab).png" alt="">
+                            </a>
+                            <a href="https://sulbing.com/menu/?type=%EC%9D%8C%EB%A3%8C" aria-label="음료 메뉴 보기">
+                                <img src="./image/btn_drink(tab).png" alt="">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="menuListSlideWrapper">
+                        <div class="swiper menuListSlide">
+                            <div class="swiper-wrapper">
+
+                                <div class="swiper-slide">
+                                    <a href="https://sulbing.com/menu/menu_view.php?menu=123" aria-label="스윗캔디구슬설빙 상세보기">
+                                        <div class="img"><img src="./image/1.png" alt="스윗캔디구슬설빙"></div>
+                                        <div class="txt">스윗캔디구슬설빙</div>
+                                    </a>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <a href="https://sulbing.com/menu/menu_view.php?menu=124" aria-label="초코바닐라구슬설빙 상세보기">
+                                        <div class="img"><img src="./image/2.png" alt="초코바닐라구슬설빙"></div>
+                                        <div class="txt">초코바닐라구슬설빙</div>
+                                    </a>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <a href="https://sulbing.com/menu/menu_view.php?menu=120" aria-label="흑절미설빙 상세보기">
+                                        <div class="img"><img src="./image/3.png" alt="흑절미설빙"></div>
+                                        <div class="txt">흑절미설빙</div>
+                                    </a>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <a href="https://sulbing.com/menu/menu_view.php?menu=121" aria-label="팥흑절미설빙 상세보기">
+                                        <div class="img"><img src="./image/5.png" alt="팥흑절미설빙"></div>
+                                        <div class="txt">팥흑절미설빙</div>
+                                    </a>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <a href="https://sulbing.com/menu/menu_view.php?menu=118" aria-label="더 돼지바 설빙 상세보기">
+                                        <div class="img"><img src="./image/4.png" alt="더 돼지바 설빙"></div>
+                                        <div class="txt">깨먹는THE돼지바설빙</div>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
-              </div>
-            </li>
-            <li class="product-card">
-              <div class="product-card__media"><img src="https://picsum.photos/300/300?random=44" alt="상품3" /></div>
-              <div class="product-card__body">
-                <div class="product-card__title">봄맞이 미술 재료 키트</div>
-                <div class="product-card__price price">
-                  <strong>19,800</strong><span class="won">원</span>
+            </div>
+        </section>
+
+
+
+
+        <!-- ===========================================================
+   🟢 SNS
+=========================================================== -->
+        <section class="sns" aria-labelledby="sns-title">
+            <h2 id="sns-title" class="sr-only">설빙 SNS 소식</h2>
+
+            <div class="sns_inner">
+
+                <div class="sns_header">
+                    <h3><img src="./image/main_title_02.png" alt="SNS 소식"></h3>
+
+                    <ul class="sns_list">
+                        <li>
+                            <a href="#" aria-label="설빙 페이스북">
+                                <img src="./image/btn_sns_01.png" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" aria-label="설빙 인스타그램">
+                                <img src="./image/btn_sns_02.png" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" aria-label="설빙 유튜브">
+                                <img src="./image/btn_sns_03.png" alt="">
+                            </a>
+                        </li>
+                    </ul>
                 </div>
-              </div>
-            </li>
-          </ul>
-        </div>
 
-        <div class="products__nav">
-          <button class="products__btn products__btn--prev" id="btnPrev">‹</button>
-          <button class="products__btn products__btn--next" id="btnNext">›</button>
-        </div>
-      </section>
-    </div>
-  </section>
+                <div class="sns_pic">
+                    <ul>
+                        <li><img src="./image/sns_1.jpg" alt="SNS 게시물 1"></li>
+                        <li><img src="./image/sns_2.jpg" alt="SNS 게시물 2"></li>
+                        <li><img src="./image/sns_3.jpg" alt="SNS 게시물 3"></li>
+                        <li><img src="./image/sns_4.jpg" alt="SNS 게시물 4"></li>
+                    </ul>
+                </div>
 
-  <footer>
-    <div class="footer__inner">
-      <section>
-        <div class="footer__brand">
-          <img src="https://picsum.photos/seed/logo/100/30" alt="KOMANGSE 로고" />
-          <strong>KOMANGSE</strong>
-        </div>
-        <p class="footer__desc">
-          유아교육자료, 원운영도우미, 커뮤니티까지 선생님과 함께 성장하는 꼬망세
-        </p>
-      </section>
+            </div>
+        </section>
 
-      <nav>
-        <h4 class="footer__title">바로가기</h4>
-        <div class="footer__links">
-          <a href="#">자료실</a>
-          <a href="#">AI비서</a>
-          <a href="#">원운영도우미</a>
-          <a href="#">커뮤니티</a>
-          <a href="#">꼬망세몰</a>
-        </div>
-      </nav>
 
-      <nav>
-        <h4 class="footer__title">정책/지원</h4>
-        <div class="footer__links">
-          <a href="#">이용약관</a>
-          <a href="#">개인정보처리방침</a>
-          <a href="#">고객센터</a>
-        </div>
-      </nav>
-    </div>
 
-    <div class="footer__bottom">
-      <div>© 2025 KOMANGSE. All rights reserved.</div>
-      <div class="footer__sns">
-        <a href="#">IG</a>
-        <a href="#">YT</a>
-        <a href="#">FB</a>
-      </div>
-    </div>
-  </footer>
 
-  <script>
-    const viewport = document.getElementById('productsViewport');
-    const btnPrev = document.getElementById('btnPrev');
-    const btnNext = document.getElementById('btnNext');
-    const step = 300;
-    btnPrev.addEventListener('click', () => viewport.scrollBy({ left: -step, behavior: 'smooth' }));
-    btnNext.addEventListener('click', () => viewport.scrollBy({ left: step, behavior: 'smooth' }));
-  </script>
+        <!-- ===========================================================
+   🟤 STORE & 창업 안내
+=========================================================== -->
+        <section class="store-franchise" aria-label="매장검색 및 창업 안내">
+            <div class="store-search">
+                <img src="./image/main_banner_store.png" class="pcOnly" aria-hidden="true" alt="">
+                <img src="./image/main_banner_store(tab).png" class="mobileOnly" alt="가까운 설빙 매장 찾기">
+            </div>
 
+            <div class="franchise-info">
+                <img src="./image/main_banner_intro.png" class="pcOnly" aria-hidden="true" alt="">
+                <img src="./image/main_banner_intro(tab).png" class="mobileOnly" alt="설빙 창업 안내">
+            </div>
+        </section>
+
+
+
+        <!-- ===========================================================
+   ⚫ FOOTER
+=========================================================== -->
+        <footer aria-label="사이트 정보">
+            <img src="./image/footer_250416_(1).png" class="pcOnly" aria-hidden="true" alt="">
+            <img src="./image/footer_tab.png" class="mobileOnly" alt="설빙 푸터 정보">
+        </footer>
+
+
+
+
+        <!-- ===========================================================
+   JS
+=========================================================== -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="./js/slider.js"></script>
+        <script src="./js/swiper_menu.js"></script>
+        <script src="./js/hamburger.js"></script>
+
+    </main>
 </body>
 
 </html>
